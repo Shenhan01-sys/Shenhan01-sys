@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="t d">
+  <title id="t">Hans Gunawan</title>
+  <desc id="d">AI agent and automation engineer, smart contract builder. Information Systems at UKDW, Yogyakarta.</desc>
+  <defs>
+    <radialGradient id="glow" cx="78%" cy="40%" r="60%">
+      <stop offset="0" stop-color="#7F00FF" stop-opacity=".55"/>
+      <stop offset=".45" stop-color="#3C096C" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#040008" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="8%" cy="110%" r="45%">
+      <stop offset="0" stop-color="#B373FD" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#040008" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#FCFAFF"/>
+      <stop offset=".6" stop-color="#E4D4FF"/>
+      <stop offset="1" stop-color="#B373FD"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" x2="1">
+      <stop offset="0" stop-color="#B373FD" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#B373FD" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#B373FD" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#3C096C" stroke-opacity=".35" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="380" rx="18"/></clipPath>
+    <style>
+      .mono{font-family:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+      .sans{font-family:'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+      .node{fill:#B373FD}
+      .pulse{animation:pulse 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+      .p2{animation-delay:.8s}.p3{animation-delay:1.6s}.p4{animation-delay:2.4s}
+      @keyframes pulse{0%,100%{opacity:.35;transform:scale(1)}50%{opacity:1;transform:scale(1.6)}}
+      .edge{stroke:#B373FD;stroke-opacity:.35;stroke-width:1.2;fill:none;stroke-dasharray:4 6;animation:flow 6s linear infinite}
+      @keyframes flow{to{stroke-dashoffset:-120}}
+      .scanline{animation:scan 7s cubic-bezier(.6,0,.4,1) infinite}
+      @keyframes scan{0%{transform:translateY(-10px);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(390px);opacity:0}}
+      .rot text{opacity:0;animation:rot 12s infinite}
+      .rot text:nth-child(2){animation-delay:4s}
+      .rot text:nth-child(3){animation-delay:8s}
+      @keyframes rot{0%{opacity:0;transform:translateY(8px)}4%,29%{opacity:1;transform:translateY(0)}33%,100%{opacity:0;transform:translateY(-8px)}}
+      .caret{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .ring{fill:none;stroke:#7F00FF;stroke-opacity:.5;animation:spin 40s linear infinite;transform-origin:930px 170px}
+      .ring2{animation-duration:60s;animation-direction:reverse}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      @media (prefers-reduced-motion:reduce){*{animation:none!important}.rot text:first-child{opacity:1}}
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="380" fill="#040008"/>
+    <rect width="1200" height="380" fill="url(#grid)"/>
+    <rect width="1200" height="380" fill="url(#glow)"/>
+    <rect width="1200" height="380" fill="url(#glow2)"/>
+
+    <!-- agent graph -->
+    <circle class="ring" cx="930" cy="170" r="128" stroke-dasharray="2 10"/>
+    <circle class="ring ring2" cx="930" cy="170" r="88" stroke-dasharray="40 14"/>
+    <g>
+      <path class="edge" d="M930 170 L1040 92 M930 170 L1062 220 M930 170 L842 262 M930 170 L818 104 M1040 92 L1062 220 M818 104 L842 262 M1062 220 L1120 300 M1040 92 L1130 60"/>
+      <circle class="node pulse" cx="1040" cy="92" r="5"/>
+      <circle class="node pulse p2" cx="1062" cy="220" r="5"/>
+      <circle class="node pulse p3" cx="842" cy="262" r="5"/>
+      <circle class="node pulse p4" cx="818" cy="104" r="5"/>
+      <circle class="node pulse p2" cx="1120" cy="300" r="3.5"/>
+      <circle class="node pulse p3" cx="1130" cy="60" r="3.5"/>
+      <rect x="902" y="142" width="56" height="56" rx="10" fill="#0D0019" stroke="#B373FD" stroke-width="1.5"/>
+      <text x="930" y="176" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#C49DFF">AI</text>
+      <text x="1048" y="80" class="mono" font-size="11" fill="#878594">agent</text>
+      <text x="1072" y="216" class="mono" font-size="11" fill="#878594">contract</text>
+      <text x="760" y="282" class="mono" font-size="11" fill="#878594">human ok</text>
+      <text x="740" y="100" class="mono" font-size="11" fill="#878594">ledger</text>
+    </g>
+
+    <!-- copy -->
+    <text x="64" y="86" class="mono" font-size="14" letter-spacing="3" fill="#B373FD">// HELLO, I'M</text>
+    <text x="60" y="160" class="sans" font-size="72" font-weight="700" letter-spacing="-2" fill="url(#name)">Hans Gunawan</text>
+    <text x="64" y="204" class="sans" font-size="22" fill="#B4B3C5">I build AI agents, on-chain apps and the data systems under them.</text>
+
+    <g class="mono" font-size="17" fill="#FCFAFF">
+      <text x="64" y="252" fill="#7F00FF">&gt;</text>
+      <g class="rot">
+        <text x="86" y="252">agents that act on their own, and stop for a human</text>
+        <text x="86" y="252">contracts that pay only when the work is verified</text>
+        <text x="86" y="252">ERPs that keep every kitchen's stock honest</text>
+      </g>
+    </g>
+
+    <!-- chips -->
+    <g class="mono" font-size="12.5">
+      <rect x="64" y="292" width="226" height="34" rx="17" fill="#0D0019" stroke="#3C096C"/>
+      <circle cx="84" cy="309" r="4" fill="#C49DFF" class="pulse"/>
+      <text x="96" y="313" fill="#FCFAFF">ETHGlobal semi-finalist</text>
+      <rect x="302" y="292" width="222" height="34" rx="17" fill="#0D0019" stroke="#3C096C"/>
+      <text x="322" y="313" fill="#FCFAFF">1st, Mantle Turing Test</text>
+      <rect x="536" y="292" width="186" height="34" rx="17" fill="#0D0019" stroke="#3C096C"/>
+      <text x="556" y="313" fill="#FCFAFF">30+ shipped builds</text>
+    </g>
+
+    <text x="1136" y="356" text-anchor="end" class="mono" font-size="12" fill="#878594">Yogyakarta, Indonesia · UKDW Information Systems</text>
+
+    <rect class="scanline" x="0" y="0" width="1200" height="2" fill="url(#scan)" opacity=".7"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="379" rx="18" fill="none" stroke="#3C096C"/>
+</svg>

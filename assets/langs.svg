@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="252" viewBox="0 0 440 252" role="img" aria-label="Top languages">
+  <style>.in{opacity:0;animation:in .6s ease forwards}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}@media (prefers-reduced-motion:reduce){.in{animation:none;opacity:1}}</style>
+  <rect x=".5" y=".5" width="439" height="251" rx="14" fill="#040008" stroke="#3C096C"/>
+  <rect x="1" y="1" width="438" height="3" rx="1.5" fill="#7F00FF" opacity=".8"/>
+  <text x="28" y="44" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="2" fill="#B373FD">// TOP LANGUAGES</text>
+  <rect x="28" y="62" width="384" height="10" rx="5" fill="#0D0019"/>
+  <rect x="28.0" y="62" width="250.3" height="10" fill="#B373FD"/>
+  <rect x="278.3" y="62" width="75.4" height="10" fill="#7F00FF"/>
+  <rect x="353.7" y="62" width="22.3" height="10" fill="#E4D4FF"/>
+  <rect x="376.1" y="62" width="17.8" height="10" fill="#5B0FB0"/>
+  <rect x="393.9" y="62" width="9.7" height="10" fill="#C49DFF"/>
+  <rect x="403.6" y="62" width="8.4" height="10" fill="#8A4DE0"/>
+  <rect x="28" y="62" width="384" height="10" rx="5" fill="none" stroke="#040008" stroke-width="2"/>
+  <g class="in" style="animation-delay:0.1s">
+    <circle cx="34" cy="104" r="6" fill="#B373FD"/>
+    <text x="48" y="108.5" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#FCFAFF">JavaScript</text>
+    <text x="214" y="108.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#878594">63.1%</text>
+  </g>
+  <g class="in" style="animation-delay:0.18s">
+    <circle cx="240" cy="104" r="6" fill="#7F00FF"/>
+    <text x="254" y="108.5" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#FCFAFF">TypeScript</text>
+    <text x="420" y="108.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#878594">19.0%</text>
+  </g>
+  <g class="in" style="animation-delay:0.26s">
+    <circle cx="34" cy="142" r="6" fill="#E4D4FF"/>
+    <text x="48" y="146.5" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#FCFAFF">Python</text>
+    <text x="214" y="146.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#878594">5.6%</text>
+  </g>
+  <g class="in" style="animation-delay:0.33999999999999997s">
+    <circle cx="240" cy="142" r="6" fill="#5B0FB0"/>
+    <text x="254" y="146.5" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#FCFAFF">HTML</text>
+    <text x="420" y="146.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#878594">4.5%</text>
+  </g>
+  <g class="in" style="animation-delay:0.42000000000000004s">
+    <circle cx="34" cy="180" r="6" fill="#C49DFF"/>
+    <text x="48" y="184.5" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#FCFAFF">PHP</text>
+    <text x="214" y="184.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#878594">2.4%</text>
+  </g>
+  <g class="in" style="animation-delay:0.5s">
+    <circle cx="240" cy="180" r="6" fill="#8A4DE0"/>
+    <text x="254" y="184.5" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#FCFAFF">Solidity</text>
+    <text x="420" y="184.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#878594">2.1%</text>
+  </g>
+  <text x="416" y="238" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#878594">by code size, public repos · updated 2026-12-09</text>
+</svg>
