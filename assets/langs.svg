@@ -4,22 +4,22 @@
   <rect x="1" y="1" width="438" height="3" rx="1.5" fill="#7F00FF" opacity=".8"/>
   <text x="28" y="44" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" letter-spacing="2" fill="#B373FD">// TOP LANGUAGES</text>
   <rect x="28" y="62" width="384" height="10" rx="5" fill="#0D0019"/>
-  <rect x="28.0" y="62" width="249.3" height="10" fill="#B373FD"/>
-  <rect x="277.3" y="62" width="75.4" height="10" fill="#7F00FF"/>
-  <rect x="352.7" y="62" width="23.5" height="10" fill="#E4D4FF"/>
-  <rect x="376.2" y="62" width="17.7" height="10" fill="#5B0FB0"/>
-  <rect x="393.9" y="62" width="9.7" height="10" fill="#C49DFF"/>
-  <rect x="403.6" y="62" width="8.4" height="10" fill="#8A4DE0"/>
+  <rect x="28.0" y="62" width="248.5" height="10" fill="#B373FD"/>
+  <rect x="276.5" y="62" width="75.2" height="10" fill="#7F00FF"/>
+  <rect x="351.7" y="62" width="23.6" height="10" fill="#E4D4FF"/>
+  <rect x="375.3" y="62" width="17.7" height="10" fill="#5B0FB0"/>
+  <rect x="393.0" y="62" width="9.6" height="10" fill="#C49DFF"/>
+  <rect x="402.6" y="62" width="9.4" height="10" fill="#8A4DE0"/>
   <rect x="28" y="62" width="384" height="10" rx="5" fill="none" stroke="#040008" stroke-width="2"/>
   <g class="in" style="animation-delay:0.1s">
     <circle cx="34" cy="104" r="6" fill="#B373FD"/>
     <text x="48" y="108.5" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#FCFAFF">JavaScript</text>
-    <text x="214" y="108.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#878594">61.5%</text>
+    <text x="214" y="108.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#878594">61.3%</text>
   </g>
   <g class="in" style="animation-delay:0.18s">
     <circle cx="240" cy="104" r="6" fill="#7F00FF"/>
     <text x="254" y="108.5" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#FCFAFF">TypeScript</text>
-    <text x="420" y="108.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#878594">18.6%</text>
+    <text x="420" y="108.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#878594">18.5%</text>
   </g>
   <g class="in" style="animation-delay:0.26s">
     <circle cx="34" cy="142" r="6" fill="#E4D4FF"/>
@@ -38,8 +38,8 @@
   </g>
   <g class="in" style="animation-delay:0.5s">
     <circle cx="240" cy="180" r="6" fill="#8A4DE0"/>
-    <text x="254" y="184.5" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#FCFAFF">Solidity</text>
-    <text x="420" y="184.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#878594">2.1%</text>
+    <text x="254" y="184.5" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#FCFAFF">Rust</text>
+    <text x="420" y="184.5" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#878594">2.3%</text>
   </g>
-  <text x="416" y="238" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#878594">by code size, public repos · updated 2026-12-31</text>
+  <text x="416" y="238" text-anchor="end" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9.5" fill="#878594">by code size, public repos · updated 2027-01-01</text>
 </svg>
